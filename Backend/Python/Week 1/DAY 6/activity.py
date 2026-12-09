@@ -72,7 +72,12 @@
 # print(result)
 
 
-pattern = [1, 2, 1, 2, 3]
+# pattern = [1, 2, 1, 2, 3]
 
-for i in pattern:
-    print("*" * i)
+# for i in pattern:
+#     print("*" * i)
+
+i = 10
+while i > 0:
+    print("hello")
+    i += 1
