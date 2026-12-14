@@ -231,19 +231,20 @@
 #     print("Transaction:", amount)
 
 
-def decortor(func):
-    def wrapper():
-        print("Checking login details...")
+# def decortor(func):
+#     def wrapper():
+#         print("Checking login details...")
 
-        func()
+#         func()
 
-    return wrapper
-
-
-@decortor
-def login():
-
-    print("User logged in successfully!")
+#     return wrapper
 
 
-login()
+# @decortor
+# def login():
+
+#     print("User logged in successfully!")
+# login()
+
+
+
