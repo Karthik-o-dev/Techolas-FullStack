@@ -9,7 +9,7 @@ export const App = () => {
 
   const [cart, setCart] = useState<CartItem[]>([]);
 
-  // Add product to cart
+
   const addToCart = (product: Product): void => {
 
     setCart((prevCart) => {

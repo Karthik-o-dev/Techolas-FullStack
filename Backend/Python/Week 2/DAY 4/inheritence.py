@@ -64,13 +64,16 @@ class Animal:
     def eat(self):
         print("animal eat meats")
 
+
 class Dog(Animal):
     def bark(self):
         print("dog barks")
 
+
 class cat(Animal):
     def meow(self):
         print("cat meow")
+
 
 c1 = Dog()
 c2 = cat()
@@ -88,17 +91,21 @@ class A:
     def display_a(self):
         print("Class A")
 
+
 class B(A):
     def display_b(self):
         print("Class B")
+
 
 class C(A):
     def display_c(self):
         print("Class C")
 
+
 class D(B, C):
     def display_d(self):
         print("Class D")
+
 
 obj = D()
 
@@ -106,3 +113,23 @@ obj.display_a()
 obj.display_b()
 obj.display_c()
 obj.display_d()
+
+
+class Parent:
+    def __init__(self, name):
+        self.name = name
+        print("parent class")
+
+    def greet(self, count):
+        print(f"hello dmaaaa {self.name}")
+        print(f"total count {count}")
+
+
+class Child(Parent):
+    def __init__(self, name):
+        super().__init__(name)
+        super().greet(100)
+        print("Good morning")
+
+
+c = Child("john")
