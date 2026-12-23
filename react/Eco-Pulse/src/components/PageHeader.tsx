@@ -13,7 +13,7 @@ export const PageHeader = () => {
                 Environmental Overview
             </h2>
 
-            <p className="mt-1 text-sm text-gray-700">
+            <p className="mt-1 text-xs text-gray-500">
                 Monitor weather and air quality conditions around the world in real time.
             </p>
         </div>
