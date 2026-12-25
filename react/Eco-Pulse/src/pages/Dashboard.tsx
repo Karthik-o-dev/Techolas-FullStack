@@ -1,5 +1,8 @@
 import { AirQualityCard } from "../components/AirQualityCard"
+import { AtmosphericIndicators } from "../components/AtmosphericIndicators"
 import { CitySearch } from "../components/CitySearch"
+import { EnvironmentalTrends } from "../components/EnvironmentalTrends"
+import { ForecastSection } from "../components/ForecastSection"
 import { PageHeader } from "../components/PageHeader"
 import { WeatherCard } from "../components/WeatherCard"
 
@@ -17,6 +20,10 @@ export const Dashboard = () => {
                     <AirQualityCard />
                 </div>
             </div>
+
+            <AtmosphericIndicators />
+            <ForecastSection />
+            <EnvironmentalTrends />
         </div>
     </main>
 }
