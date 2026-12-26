@@ -1,7 +1,7 @@
 import { Droplets, Eye, MapPin, Sun, Wind } from "lucide-react"
 
 export const WeatherCard = () => {
-    return <section className="rounded-2xl border border-gray-200 bg-white p-5 shadow-sm">
+    return <section className="rounded-2xl border border-gray-200 bg-linear-to-bl from-emerald-50 via-white to-emerald-50 p-5 shadow-sm">
         <div className="flex items-center justify-between mb-5">
             <div>
                 <p className="text-sm font-medium text-gray-500">CURRENT WEATHER</p>

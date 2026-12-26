@@ -8,7 +8,7 @@ import { PageHeader } from "../components/PageHeader"
 import { WeatherCard } from "../components/WeatherCard"
 
 export const Dashboard = () => {
-    return <main className="bg-gray-50 min-h-screen w-full">
+    return <main className="min-h-screen w-full bg-gray-100">
         <div className="mx-auto w-full max-w-7xl px-4 py-8 sm:px-6 lg:px-8">
             <PageHeader />
             <CitySearch />
