@@ -33,19 +33,19 @@ export const WeatherCard = () => {
 
         <div className="grid grid-cols-3 gap-3 border-t border-gray-100 pt-4">
 
-            <div className="bg-gray-200 rounded-lg p-2">
+            <div className="bg-blue-50 rounded-lg p-2">
                 <Droplets size={18} className="mb-2 text-blue-500" />
                 <p className="text-xs text-gray-500">Humidity</p>
                 <p className="mt-1 font-semibold text-gray-800">78%</p>
             </div>
 
-            <div className="bg-gray-200 rounded-lg p-2">
+            <div className="bg-blue-50 rounded-lg p-2">
                 <Wind size={18} className="mb-2 text-green-600" />
                 <p className="text-xs text-gray-500">Wind</p>
                 <p className="mt-1 font-semibold text-gray-800">12 km/h</p>
             </div>
 
-            <div className="bg-gray-200 rounded-lg p-2">
+            <div className="bg-blue-50 rounded-lg p-2">
                 <Eye size={18} className="mb-2 text-purple-500" />
                 <p className="text-xs text-gray-500">Visibility</p>
                 <p className="mt-1 font-semibold text-gray-800">8 km</p>

@@ -38,7 +38,7 @@ export const AirQualityCard = () => {
 
             <div className="grid grid-cols-4 gap-4">
                 {pollutants.map((item) => (
-                    <div key={item.name} className="bg-gray-200 rounded-lg p-3">
+                    <div key={item.name} className="bg-blue-50 rounded-lg p-3">
                         <p className="text-xs text-gray-500">{item.name}</p>
                         <p className="mt-1 text-sm font-semibold text-gray-800">{item.value}</p>
                     </div>

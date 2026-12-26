@@ -19,8 +19,8 @@ export const Navbar = () => {
 
             <div className="hidden items-center gap-1 md:flex">
                 <a href="/" className="rounded-lg bg-green-100 px-4 py-2 text-sm font-medium text-green-800">Overview</a>
-                <a href="/compare" className="rounded-lg px-4 py-2 text-sm text-gray-600 hover:bg-gray-100">Compare Cites</a>
-                <a href="/favourites" className="rounded-lg px-4 py-2 text-sm text-gray-600 hover:bg-gray-100">Favourites</a>
+                <a href="/compare" className="rounded-lg px-4 py-2 text-sm text-gray-600 hover:bg-blue-50">Compare Cites</a>
+                <a href="/favourites" className="rounded-lg px-4 py-2 text-sm text-gray-600 hover:bg-blue-50">Favourites</a>
             </div>
 
             <div className="flex shrink-0 items-center gap-2 sm:gap-4">
