@@ -1,7 +1,7 @@
 import { Bell, Leaf, Menu, Moon, Search, User } from "lucide-react"
 
 export const Navbar = () => {
-    return <nav className="w-full border-b border-gray-200 bg-white">
+    return <nav className="w-full border-b border-gray-200 bg-white sticky top-0">
         <div className="mx-auto flex w-full max-w-7xl items-center justify-between gap-3 px-3 py-3 sm:px-5 sm:py-4">
             <div className="flex items-center gap-2 shrink-0">
                 <div className="rounded-lg bg-green-100 p-2">
